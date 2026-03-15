@@ -1,4 +1,10 @@
-import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
+import {
+  Card,
+  CardContent,
+  CardDescription,
+  CardHeader,
+  CardTitle
+} from "@/components/ui/card"
 
 export default function DashboardPage() {
   return (
@@ -6,7 +12,7 @@ export default function DashboardPage() {
       <div>
         <h1 className="text-3xl font-bold">Welcome to Dashboard v2</h1>
         <p className="text-muted-foreground">
-          Here&aposs an overview of your application
+          Here's an overview of your application
         </p>
       </div>
 
